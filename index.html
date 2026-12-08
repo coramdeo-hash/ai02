@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신구미콘2학년</title>
+  
+    <!--구글 웹폰트 적용-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR&family=Sunflower:wght@300&display=swap" rel="stylesheet">
+
+    <style>
+        /*reset*/
+
+        * {margin:0; padding:0;} 
+        body {font-size:12px; font-family: sans-serif; background: #d7d7d7; font-family: "Sunflower", sans-serif;
+        font-weight: 300; font-style: normal;}
+        img {border:0;} 
+        ul {list-style:none;} 
+        a {text-decoration: none; color:inherit;} 
+
+
+        /*내부 CSS*/
+
+        /*PC+tablet*/
+        h1 {font-size:46px; text-align: center; margin-top: 70px; margin-bottom: 50px; color:#212121}
+
+        #site_wrap {width:80%; max-width:1000px; margin:0 auto;}
+
+        #site_wrap div {width:100%; margin-bottom:60px; border-radius:10px 120px 120px 10px; 
+            padding: 30px 40px; box-sizing: border-box; }
+
+        #site_wrap a .site1 {background: #E1251B; color: #fff; border: 5px solid #222;}
+        #site_wrap a:hover .site1 {background: #ccc; color: #fff; border: 5px solid #000; transition: all 0.2s;}
+        #site_wrap a .site1 .title {font-size:2vh; color:#000; margin-bottom:0.5vh;}      
+        #site_wrap a .site1 .name {font-size:3vh; color:#000; margin-bottom:5vh;}
+        #site_wrap a .site1 .detail {font-size:1.5em; color:#333; margin-bottom:0.5em;}
+        #site_wrap a .site1 .date {font-size:1.5em; color:#333;}
+
+        #site_wrap a:hover a:active .site1 {box-shadow: 0 0 10px #000;}
+        #site_wrap a:hover .site1 .title {color:#333;}
+        #site_wrap a:hover .site1 .name {color:#000; text-decoration: underline;}
+        #site_wrap a:hover .site1 .detail {color:#000; }
+        #site_wrap a:hover .site1 .date {color:#000;}
+
+
+
+        #site_wrap a .site2 {background: #28a187; color: #222; border: 5px solid #222;}
+        #site_wrap a:hover .site2 {background: #fc8946; color: #fbffa1; border: 5px solid #000; transition: all 0.2s;}
+
+        #site_wrap a .site2 .title {font-size:2vh; color:#333; margin-bottom:0.5vh;}
+        #site_wrap a .site2 .name {font-size:3vh; color:#000; margin-bottom:5vh;}
+        #site_wrap a .site2 .detail {font-size:1.5em; color:#555; margin-bottom:0.5em;}
+        #site_wrap a .site2 .date {font-size:1.5em; color:#000;}
+
+        #site_wrap a:hover a:active .site2 {box-shadow: 0 0 10px #000;}
+        #site_wrap a:hover .site2 .title {color:#333;}
+        #site_wrap a:hover .site2 .name {color:#000; text-decoration: underline;}
+        #site_wrap a:hover .site2 .detail {color:#000; }
+        #site_wrap a:hover .site2 .date {color:#000;}
+
+
+
+        .copyright {font-size: 16px; text-align: center; color: #000; margin-top: 60px; margin-bottom: 50px; }
+
+        .gpt {
+            width:80%; max-width:1000px; margin:0 auto;
+            border-radius:30px 30px 10px 10px; padding: 22px; box-sizing: border-box;
+            justify-content: center;
+        }
+
+        .content-list {
+            width: 1200px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        } 
+        
+        .content-item {
+            flex: 1;
+            padding: 20px;
+            background-color: #e8e8e8;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .content-item h2 {
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+
+        .content-item p {
+            font-size: 1em;
+            line-height: 1.6;
+            color: #333;
+        }
+
+
+        /*mobile*/
+        @media all and (max-width:640px) {
+            
+            body {font-size:1em; background: #d0ebec;}
+
+            h1 {font-size:3.5vh; margin-top: 50px; margin-bottom: 50px; color:#1160a4;}
+
+            #site_wrap div {width:100%; margin-bottom: 50px; border-radius:30px 30px 10px 10px; padding: 22px; box-sizing: border-box; }
+            
+
+            #site_wrap a .site1 .title {font-size:2vh; color:#333; margin-bottom:1vh;}
+            #site_wrap a .site1 .name {font-size:4.5vh; color:#000; margin-bottom:5vh;}
+            #site_wrap a .site1 .detail {font-size:0.7em,; color:#555; margin-bottom:0.5em;}
+            #site_wrap a .site1 .date {font-size:1em; color:#000;}
+
+            #site_wrap a .site2 .title {font-size:2vh; color:#333; margin-bottom:1vh;}
+            #site_wrap a .site2 .name {font-size:4.5vh; color:#000; margin-bottom:5vh;}
+            #site_wrap a .site2 .detail {font-size:0.7em,; color:#555; margin-bottom:0.5em;}
+            #site_wrap a .site2 .date {font-size:1em; color:#000;}
+
+
+            #site_wrap a .site3 .title {font-size:2vh; color:#333; margin-bottom:1vh;}
+            #site_wrap a .site3 .name {font-size:4.5vh; color:#000; margin-bottom:5vh;}
+            #site_wrap a .site3 .detail {font-size:0.7em,; color:#555; margin-bottom:0.5em;}
+            #site_wrap a .site3 .date {font-size:1em; color:#000;}
+
+
+
+            .copyright {font-size: 2vh; width:70%; margin:0 auto 10px auto; }
+
+            
+
+
+        
+
+            
+
+        }
+    </style>
+</head>
+<body>    
+    <h1> 000 Web Site Project</h1>
+
+    <div id="site_wrap">
+        <a href="hanmi/index.html" target="_blank">
+            <div class="site1">
+                <h3 class="title">웹표준 사이트 프로젝트[공동]</h3>
+                <h2 class="name">한미약품</h2>
+                <p class="detail">웹디자인/웹퍼블리싱/웹콘텐츠/서버</p>
+                <p class="date">2026. 11.~ 2026. 11. </p>
+            </div>
+        </a>
+        <a href="celltrion/index.html" target="_blank">
+            <div class="site2">
+                <h3 class="title">웹표준 사이트 프로젝트[개인]</h3>
+                <h2 class="name">직접선택한사이트</h2>
+                <p class="detail">웹디자인/웹퍼블리싱/웹콘텐츠/서버</p>
+                <p class="date">2026. 11. ~ 2026.12. </p>
+            </div>
+        </a>
+    </div>
+
+    
+
+    <p class="copyright">Copyright (C) 2026 신구대학교 미디어콘텐츠과 Design by name | 010-0000-0000 | e-mail : aaa@naver.com </p>
+
+</body>
+</html>
